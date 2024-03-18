@@ -5,13 +5,13 @@
 TODO
 
 ## Team
-* Bartosz Błachut - DevOps
+* Bartosz Błachut - PO, DevOps
 * Julia Smejkal - Frontend
-* Laurenz Kirchmayr - Backend
-* Michael Köppl - Backend
-* Nikolaus Spring - PM, Backend
+* Laurenz Kirchmayr - Backend (Scrapers), DevOps
+* Michael Köppl - Backend (DB, Notifications)
+* Nikolaus Spring - PO, Backend (DB, Notifications)
 * Michael Kurz - Backend, Frontend
-* Guilherme Oliveira - Backend
+* Guilherme Oliveira - Backend (Scrapers), DevOps
 
 ## TODOs for first meeting with Constanze
 1. UX sketch (Julia, Gui, Bartosz)
