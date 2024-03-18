@@ -4,6 +4,8 @@
 
 TODO
 
+[Architecture](https://github.com/AustrianDataLAB/GeWoScout/wiki/Architecture)
+
 ## Team
 * Bartosz Błachut - PO, DevOps
 * Julia Smejkal - Frontend
