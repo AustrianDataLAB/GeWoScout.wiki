@@ -32,6 +32,7 @@ TODO
 ### Milestone 1: Project Kickoff and Prototype (By April 15)
 * Establish the project framework, including repository setup, licensing, and roles.
 * Develop a UX sketch and value proposition.
+* First meeting with Constanze (By end of March)
 * Create a prototype with minimal functionality to understand feasibility and gather early feedback.
 
 ### Milestone 2: Core Feature Development (By May 15)
@@ -45,8 +46,9 @@ TODO
 
 ### Milestone 4: Final Review and Presentation Prep (Mid-June)
 * Finalize any outstanding development work and polish the application.
-* Prepare the final presentation.
+* Prepare the final presentation (Until June 21).
 * Finalize documentation, including Readme, in-repo documentation, and any supplemental materials.
+* Conduct the final presentation (June 27).
 
 
 
