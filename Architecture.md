@@ -40,3 +40,31 @@
 
 * Set of Azure Functions that form the backend for the frontend application.
 * Handling of business logic, e.g. querying/filtering/sorting of flat data, processing user preferences, etc.
+
+
+## Data flow
+
+1. Scrapers to DB
+  * Scraper functions extract data from their respective GeWo websites periodically and insert/update the listings in CosmosDB.
+2. Database to Notification Generation
+  * CosmosDB triggers the Notification Generation Function based on new/updated listings.
+3. Notification Service
+  * Usage of Azure Communication Service to send out emails to interested users.
+4. Frontend to Backend Interaction
+  * Frontend Static Web App communicates with the backend through integrated Azure Functions.
+5. User Auth Flow
+  * TBD
+
+## Open points
+
+### Authorization
+
+* Azure Static Web Apps support Azure Active Directory out of the box.
+* It also supports Google, Facebook, GitHub
+* Alternatively, we could create or own basic auth flow.
+
+### Frontend API management 
+
+* With the current setup, there is not much room for API management like caching.
+* TODO: Clarify if this is actually needed
+
