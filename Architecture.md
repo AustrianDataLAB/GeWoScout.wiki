@@ -1,4 +1,9 @@
 # Architecture
+
+## Overview Diagram
+
+![GeWoScoutArch](https://github.com/AustrianDataLAB/GeWoScout/assets/54682104/dd69e00d-9355-4765-835e-54b7167d0d54)
+
 ## Components
 ### Scrapers
 
