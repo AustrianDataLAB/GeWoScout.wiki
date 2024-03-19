@@ -2,7 +2,11 @@
 
 ## Overview Diagram
 
-![GeWoScoutArch](https://github.com/AustrianDataLAB/GeWoScout/assets/54682104/dd69e00d-9355-4765-835e-54b7167d0d54)
+### Functional Architecture
+![Functional Architecture](https://github.com/AustrianDataLAB/GeWoScout/assets/54682104/281ebf2b-5b9e-48d9-8b17-048b0386544d)
+
+### Proposed Solution Architecture
+![Solution Architecture](https://github.com/AustrianDataLAB/GeWoScout/assets/54682104/dd69e00d-9355-4765-835e-54b7167d0d54)
 
 ## Components
 ### Scrapers
