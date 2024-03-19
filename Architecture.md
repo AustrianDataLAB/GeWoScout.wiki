@@ -55,6 +55,28 @@
 5. User Auth Flow
   * TBD
 
+## Cost estimation
+
+To estimate the cost of this architecture, we used the Azure Pricing Calculator and made a few assumptions listed below:
+
+* Azure Cosmos DB for PostgreSQL: €16.17 monthly
+  * Region: West Europe
+  * Tier: Single Node
+  * Computing Power 1: vCore, 2 GiB RAM
+  * Storage: 128 GiB
+* Azure Functions: €0.00
+  * Region: West Europe
+  * Tier: Consumption
+  * Memory size: 128 MiB
+  * Assumed avg. execution Time: 5000ms
+  * Executions per month: 400,000
+* Static Web Apps: €0.00
+* Azure Communication Services: €2.30
+  * Number of emails per month: 10,000
+* Azure Active Directory External Identities: €0.00
+  * Region: West Europe
+  * Assumed monthly active users: 50,000 
+
 ## Open points
 
 ### Authorization
