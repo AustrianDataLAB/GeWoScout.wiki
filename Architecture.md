@@ -75,12 +75,15 @@ To estimate the cost of this architecture, we used the Azure Pricing Calculator 
   * Memory size: 128 MiB
   * Assumed avg. execution Time: 5000ms
   * Executions per month: 400,000
+    * 87,600: 10 scrapers every 5 minutes
+    * 322,400: ~32 calls per user
 * Static Web Apps: €0.00
 * Azure Communication Services: €2.30
   * Number of emails per month: 10,000
 * Azure Active Directory External Identities: €0.00
   * Region: West Europe
-  * Assumed monthly active users: 50,000 
+  * Assumed monthly active users: 10,000 
+  * Free until 50,000 MAUs
 
 Based on assumptions regarding the number of users, calls to the API, scraping runs per month, etc., the monthly cost sums up to around €29.95.
 
