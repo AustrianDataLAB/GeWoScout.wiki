@@ -1,7 +1,8 @@
 # Project GeWoScout
 
 [Architecture](https://github.com/AustrianDataLAB/GeWoScout/wiki/Architecture)
-[Userexperience sketch](https://github.com/AustrianDataLAB/GeWoScout/wiki/Userexperiencesketch)
+
+[Userexperience sketch](https://github.com/AustrianDataLAB/GeWoScout/wiki/Userexperience-sketch)
 
 ## Team
 * Bartosz Błachut - PO, DevOps
