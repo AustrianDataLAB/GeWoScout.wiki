@@ -5,7 +5,7 @@
 [Userexperience sketch - Comics](https://github.com/AustrianDataLAB/GeWoScout/wiki/Userexperience-sketch)
 
 ## Team
-* Bartosz Błachut - PO, DevOps
+* Bartosz Błachut - PO, DevOps, Backend (scrapers)
 * Julia Smejkal - Frontend
 * Laurenz Kirchmayr - Backend (Scrapers), DevOps
 * Michael Köppl - Backend (DB, Notifications)
