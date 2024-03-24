@@ -70,7 +70,7 @@
 
 To estimate the cost of this architecture, we used the Azure Pricing Calculator and made a few assumptions, listed below:
 
-* Azure Cosmos DB for PostgreSQL: €16.17 monthly
+* Azure Cosmos DB for PostgreSQL: €27.64 monthly
   * Region: West Europe
   * Tier: Single Node
   * Computing Power 1: vCore, 2 GiB RAM
@@ -94,7 +94,7 @@ To estimate the cost of this architecture, we used the Azure Pricing Calculator 
   * Assumed monthly active users: 1,000 
   * Free until 50,000 MAUs
 
-Based on assumptions regarding the number of users, calls to the API, scraping runs per month, etc., the monthly cost sums up to around €29.95.
+Based on assumptions regarding the number of users, calls to the API, scraping runs per month, etc., the monthly cost sums up to around **€29.95**.
 
 The assumed number of calls to the Azure Functions is based on the number of scrapers and our plan to run each scraper every 5 minutes and the number of calls to the API from the website every month. For the database we assumed around 500 hours of it being active every month, since it won't be running 24/7, but development will be very active and require a lot of uptime of the database.  
 
