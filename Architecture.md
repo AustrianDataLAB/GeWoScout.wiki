@@ -62,7 +62,13 @@
 
 ## Cost estimation
 
-To estimate the cost of this architecture, we used the Azure Pricing Calculator and made a few assumptions listed below:
+### Assumptions
+* One Genossenschaft releases 10 listings per month on average; We support 10 Genossenschaften --> approx. 100 new listings per month
+* We expect 1000 monthly active users, each will be interested in ~10% of listings --> 100 notifications per new listing on average
+
+### Cost by Service
+
+To estimate the cost of this architecture, we used the Azure Pricing Calculator and made a few assumptions, listed below:
 
 * Azure Cosmos DB for PostgreSQL: €16.17 monthly
   * Region: West Europe
@@ -76,8 +82,8 @@ To estimate the cost of this architecture, we used the Azure Pricing Calculator 
   * Assumed avg. execution Time: 5000ms
   * Executions per month: 400,000
     * 87,600: 10 scrapers every 5 minutes
-    * 322,000: ~32 calls per user
-    * 400: ~25 users notified per invocation
+    * 322,300: ~32 calls per user
+    * 100: ~100 users notified per invocation
 * Azure API Management: €0.00
   * Free until 1M API Calls
 * Azure Static Web Apps: €0.00
@@ -85,7 +91,7 @@ To estimate the cost of this architecture, we used the Azure Pricing Calculator 
   * Number of emails per month: 10,000
 * Azure Active Directory External Identities: €0.00
   * Region: West Europe
-  * Assumed monthly active users: 10,000 
+  * Assumed monthly active users: 1,000 
   * Free until 50,000 MAUs
 
 Based on assumptions regarding the number of users, calls to the API, scraping runs per month, etc., the monthly cost sums up to around €29.95.
