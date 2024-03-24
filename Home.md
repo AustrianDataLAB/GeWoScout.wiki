@@ -2,7 +2,7 @@
 
 [Architecture](https://github.com/AustrianDataLAB/GeWoScout/wiki/Architecture)
 
-[Userexperience sketch](https://github.com/AustrianDataLAB/GeWoScout/wiki/Userexperience-sketch)
+[Userexperience sketch - Comics](https://github.com/AustrianDataLAB/GeWoScout/wiki/Userexperience-sketch)
 
 ## Team
 * Bartosz Błachut - PO, DevOps
