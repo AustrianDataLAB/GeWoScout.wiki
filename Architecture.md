@@ -98,16 +98,4 @@ Based on assumptions regarding the number of users, calls to the API, scraping r
 
 The assumed number of calls to the Azure Functions is based on the number of scrapers and our plan to run each scraper every 5 minutes and the number of calls to the API from the website every month. For the database we assumed around 500 hours of it being active every month, since it won't be running 24/7, but development will be very active and require a lot of uptime of the database.  
 
-## Open points
-
-### Authorization
-
-* Azure Static Web Apps support Azure Active Directory out of the box.
-* It also supports Google, Facebook, GitHub
-* Alternatively, we could create or own basic auth flow.
-
-### Frontend API management 
-
-* With the current setup, there is not much room for API management like caching.
-* TODO: Clarify if this is actually needed
 
