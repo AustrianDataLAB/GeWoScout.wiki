@@ -58,7 +58,7 @@
 4. Frontend to Backend Interaction
   * Frontend Static Web App communicates with the backend through integrated Azure Functions.
 5. User Auth Flow
-  * TBD
+  * Azure Active Directory will be used for authenticating users and providing password security to our customers.
 
 ## Cost estimation
 
