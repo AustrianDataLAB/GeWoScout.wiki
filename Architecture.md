@@ -6,7 +6,8 @@
 ![Functional Architecture](https://github.com/AustrianDataLAB/GeWoScout/assets/54682104/ce988e8c-90e2-4f0c-8e6e-b74b40f89421)
 
 ### Proposed Solution Architecture
-![Solution Architecture](https://github.com/AustrianDataLAB/GeWoScout/assets/54682104/49fcd462-1674-4199-9dae-096be8468294)
+![Solution Architecture](https://github.com/AustrianDataLAB/GeWoScout/assets/5265630/155aa2a5-3a9f-470e-911d-458ac94147d1)
+
 
 
 ## Components
