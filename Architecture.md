@@ -41,6 +41,7 @@
 * Allows users to
   * Browse flats
   * Manage notification settings
+* Technology Stack: Vue, PrimeVue, Typescript
 
 ### Azure Static Web App Backend
 
