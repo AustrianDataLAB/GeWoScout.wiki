@@ -2,7 +2,7 @@
 
 ## Endpoints
 
-### GET /cities/{city}/listings
+### GET `/cities/{city}/listings`
 
 Fetches all listings (with max page size 20) from the DB.
 Use the continuationToken query parameter to retrieve further pages.
@@ -18,7 +18,7 @@ TODO figure out what to do with e.g. äöüß
 * maxSize
 ... TODO
 
-### GET /cities/{city}/listings/{id}
+### GET `/cities/{city}/listings/{id}`
 
 Fetches the listing with the given id in the given city.
 
